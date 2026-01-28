@@ -17,3 +17,9 @@ crear archivos, hacer commits pequeños y documentar el proyecto.
 ## Evidencia (evaluación formativa)
 El historial de commits muestra el progreso paso a paso del estudiante y permite evaluar:
 qué cambios se hicieron, cuándo y con qué intención.
+
+## Cómo evaluar con commits
+Se puede evaluar el trabajo revisando:
+- commits pequeños y con mensajes claros
+- progreso paso a paso (HTML primero, luego CSS, luego documentación)
+- evidencia de buenas prácticas como `.gitignore` y uso de ramas
