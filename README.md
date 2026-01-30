@@ -22,4 +22,4 @@ qué cambios se hicieron, cuándo y con qué intención.
 Se puede evaluar el trabajo revisando:
 - commits pequeños y con mensajes claros
 - progreso paso a paso (HTML primero, luego CSS, luego documentación)
-- evidencia de buenas prácticas como `.gitignore` y uso de ramas
+- buenas prácticas como usar .gitignore y trabajar con ramas
